@@ -1,0 +1,16 @@
+{
+  "name": "portfolio-my",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfolio of Olusegun Samson: technology education, personal development, business and faith.",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node --check server.js && node --check script.js",
+    "lint": "node --check server.js && node --check script.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
