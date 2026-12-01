@@ -359,4 +359,3 @@ html:not(.js) :is(.nav,.hit,.live,.deck-mode){display:none}
   .proj-search-wrap{flex:1}
   .proj-search-wrap input{width:100%}
 }
-
