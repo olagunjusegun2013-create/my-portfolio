@@ -221,6 +221,22 @@ export const INITIAL_PROJECTS: Project[] = [
     createdAt: '2026-12-01T03:40:00.000Z',
   },
   {
+    id: 'proj-mytrip-2026',
+    title: 'MyTrip — Flight Discovery & Price Intelligence',
+    category: 'Technology',
+    completedAt: '2026-12',
+    summary:
+      'Discover flights, compare airline fares, find the cheapest travel dates, and monitor route prices with an interactive destination carousel and travel intelligence tools.',
+    notes:
+      'Built with React, TypeScript, Tailwind CSS, Express, Firebase, and Recharts for flight search, flexible date fares, and route price alerts.',
+    tools: ['TypeScript', 'React', 'Tailwind CSS', 'Firebase', 'Express'],
+    liveUrl: 'https://mytrip-roan.vercel.app',
+    repoUrl: 'https://github.com/olagunjusegun2013-create/metric',
+    coverImage: '/src/assets/images/projects/mytrip_hero.jpg',
+    accent: 'c5',
+    createdAt: '2026-12-01T04:28:00.000Z',
+  },
+  {
     id: 'proj-gh-premiernews',
     title: 'PremierNews',
     category: 'Web Development',
@@ -235,22 +251,6 @@ export const INITIAL_PROJECTS: Project[] = [
     coverImage: '/src/assets/images/projects/premiernews_hero.jpg',
     accent: 'c5',
     createdAt: '2026-11-20T11:54:36.000Z',
-  },
-  {
-    id: 'proj-gh-laban-drink',
-    title: 'LABAN DRINK',
-    category: 'Business',
-    completedAt: '2026-11',
-    summary:
-      'Official beverage brand website featuring a product showcase, distributor recruitment portal, and nationwide Nigeria depot directory.',
-    notes:
-      'Built with React, TypeScript, Tailwind CSS, and Express to present product lines and distributor onboarding clearly.',
-    tools: ['TypeScript', 'React', 'Tailwind CSS', 'Express', 'Three.js'],
-    liveUrl: '',
-    repoUrl: 'https://github.com/olagunjusegun2013-create/laban_drink',
-    coverImage: '/src/assets/images/projects/laban_drink_hero.jpg',
-    accent: 'c3',
-    createdAt: '2026-11-17T17:34:54.000Z',
   },
   {
     id: 'proj-gh-vogue-house',
@@ -278,7 +278,7 @@ export const INITIAL_PROJECTS: Project[] = [
     notes:
       'Includes index, work gallery, and catalog pages built cleanly with HTML, CSS, and vanilla JavaScript.',
     tools: ['HTML5', 'CSS3', 'JavaScript'],
-    liveUrl: 'https://landingpage-olsamson.vercel.app',
+    liveUrl: 'https://landingpage-eta-nine-67.vercel.app',
     repoUrl: 'https://github.com/olagunjusegun2013-create/landing_page',
     coverImage: '/src/assets/images/proj_lumen_hero_1796121644405.jpg',
     accent: 'c4',
@@ -300,22 +300,6 @@ export const INITIAL_PROJECTS: Project[] = [
     createdAt: '2026-11-17T09:30:08.000Z',
   },
   {
-    id: 'proj-gh-login-validator',
-    title: 'Interactive Form Validator',
-    category: 'Education',
-    completedAt: '2026-11',
-    summary:
-      'Interactive HTML5, CSS3, and JavaScript form featuring real-time input validation, focus and blur feedback, password strength checks, and submission confirmation.',
-    notes:
-      'Covers required-field checks, email formatting, international phone number validation, and password rules.',
-    tools: ['HTML5', 'CSS3', 'JavaScript', 'React'],
-    liveUrl: 'https://logginweb.vercel.app',
-    repoUrl: 'https://github.com/olagunjusegun2013-create/Login-page',
-    coverImage: '/src/assets/images/proj_login_hero_1796121645319.jpg',
-    accent: 'c3',
-    createdAt: '2026-11-16T13:18:14.000Z',
-  },
-  {
     id: 'proj-gh-dms-logistics',
     title: 'DMS Enterprise Logistics Suite',
     category: 'Technology',
@@ -325,7 +309,7 @@ export const INITIAL_PROJECTS: Project[] = [
     notes:
       'Built with React, TypeScript, Tailwind CSS, and Firebase for multi-role logistics tracking and dispatch.',
     tools: ['TypeScript', 'React', 'Tailwind CSS', 'Firebase', 'Vite'],
-    liveUrl: '',
+    liveUrl: 'https://dmslogistic.vercel.app',
     repoUrl: 'https://github.com/olagunjusegun2013-create/DMS_logistics',
     coverImage: '/src/assets/images/projects/dms_logistics_hero.png',
     accent: 'c1',
@@ -341,7 +325,7 @@ export const INITIAL_PROJECTS: Project[] = [
     notes:
       'Built with React, TypeScript, Tailwind CSS, Recharts data visualizations, and Motion animations.',
     tools: ['TypeScript', 'React', 'Tailwind CSS', 'Recharts', 'Vite'],
-    liveUrl: '',
+    liveUrl: 'https://veloce-app-nine.vercel.app',
     repoUrl: 'https://github.com/olagunjusegun2013-create/veloce_app',
     coverImage: '/src/assets/images/proj_veloce_hero_1796121646795.jpg',
     accent: 'c5',
